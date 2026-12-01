@@ -8,6 +8,8 @@
 
 العربية · [English](README.md)
 
+[![تنزيل التطبيق](https://img.shields.io/badge/Download-APK-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://github.com/yousef-aman/sada-call-recorder/releases)
+
 [![الرخصة](https://img.shields.io/github/license/yousef-aman/sada-call-recorder?color=blue)](LICENSE)
 [![Android 13+](https://img.shields.io/badge/Android-13%2B-3DDC84?logo=android&logoColor=white)](#المتطلبات-والقيود)
 [![آخر إصدار](https://img.shields.io/github/v/release/yousef-aman/sada-call-recorder?include_prereleases)](https://github.com/yousef-aman/sada-call-recorder/releases)
@@ -71,7 +73,7 @@ flowchart LR
 
 ## التثبيت
 
-- **GitHub Releases:** نزّل أحدث ملف `sada-<version>.apk` من [صفحة الإصدارات](https://github.com/yousef-aman/sada-call-recorder/releases). يُنشر بجانبه ملف `.sha256`.
+- **GitHub Releases:** افتح [صفحة الإصدارات](https://github.com/yousef-aman/sada-call-recorder/releases) ونزّل ملف `sada-<version>.apk` من قسم **Assets** تحت أحدث إصدار. يُنشر بجانبه ملف `.sha256`.
 - **Obtainium:** [أضف صدى إلى Obtainium](obtainium://add/https://github.com/yousef-aman/sada-call-recorder) لتصلك التحديثات مباشرة من GitHub Releases. إن لم يفتح الرابط، الصق `https://github.com/yousef-aman/sada-call-recorder` في Obtainium يدويًا.
 - **IzzyOnDroid:** مخطّط له، وغير متوفر بعد.
 
