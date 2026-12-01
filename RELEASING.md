@@ -45,7 +45,7 @@ git tag -a v1.0.0-beta.1 -m "Sada 1.0.0-beta.1"
 git push origin v1.0.0-beta.1
 ```
 
-Tags containing `beta` are published as pre-releases. The build fails instead of falling back to the debug key if any signing secret is missing or empty. The workflow attaches `sada-<version>.apk` and `sada-<version>.apk.sha256` to the GitHub Release.
+Every tag, beta ones included, is published as a normal release marked latest, so it shows on the repository page, `releases/latest` points to it, and Obtainium finds it with its default settings. The beta label lives in the version name. The build fails instead of falling back to the debug key if any signing secret is missing or empty. The workflow attaches `sada-<version>.apk` and `sada-<version>.apk.sha256` to the GitHub Release.
 
 ## Verify the APK
 

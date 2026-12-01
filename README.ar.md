@@ -8,11 +8,11 @@
 
 العربية · [English](README.md)
 
-[![تنزيل التطبيق](https://img.shields.io/badge/Download-APK-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://github.com/yousef-aman/sada-call-recorder/releases)
+[![تنزيل التطبيق](https://img.shields.io/badge/Download-APK-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://github.com/yousef-aman/sada-call-recorder/releases/latest)
 
 [![الرخصة](https://img.shields.io/github/license/yousef-aman/sada-call-recorder?color=blue)](LICENSE)
 [![Android 13+](https://img.shields.io/badge/Android-13%2B-3DDC84?logo=android&logoColor=white)](#المتطلبات-والقيود)
-[![آخر إصدار](https://img.shields.io/github/v/release/yousef-aman/sada-call-recorder?include_prereleases)](https://github.com/yousef-aman/sada-call-recorder/releases)
+[![آخر إصدار](https://img.shields.io/github/v/release/yousef-aman/sada-call-recorder?include_prereleases)](https://github.com/yousef-aman/sada-call-recorder/releases/latest)
 [![CI](https://github.com/yousef-aman/sada-call-recorder/actions/workflows/ci.yml/badge.svg)](https://github.com/yousef-aman/sada-call-recorder/actions/workflows/ci.yml)
 [![Obtainium](https://img.shields.io/badge/Obtainium-add%20app-7b4fd0)](obtainium://add/https://github.com/yousef-aman/sada-call-recorder)
 

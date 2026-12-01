@@ -57,11 +57,6 @@ jobs:
           cp app/build/outputs/apk/release/*.apk "dist/sada-${VERSION}.apk"
           (cd dist && sha256sum "sada-${VERSION}.apk" > "sada-${VERSION}.apk.sha256")
           echo "version=$VERSION" >> "$GITHUB_OUTPUT"
-          if [[ "$GITHUB_REF_NAME" == *beta* ]]; then
-            echo "prerelease=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "prerelease=false" >> "$GITHUB_OUTPUT"
-          fi
 
       - name: Extract release notes from CHANGELOG.md
         run: |
@@ -78,10 +73,12 @@ jobs:
           [ -n "$NOTES" ] || NOTES="Release ${VERSION}. See CHANGELOG.md."
           printf '%s\n' "$NOTES" > release-notes.md
 
+      # Betas too are normal releases: a pre-release never becomes "latest", so the repo page and Obtainium skip it
       - uses: softprops/action-gh-release@v2.3.2
         with:
           body_path: release-notes.md
-          prerelease: ${{ steps.pkg.outputs.prerelease }}
+          prerelease: false
+          make_latest: true
           files: |
             dist/sada-${{ steps.pkg.outputs.version }}.apk
             dist/sada-${{ steps.pkg.outputs.version }}.apk.sha256
