@@ -1,0 +1,66 @@
+name: Device report
+description: Tell us whether Sada works on your phone
+title: "[Device] "
+labels: [device-report]
+body:
+  - type: markdown
+    attributes:
+      value: Reports for devices where Sada does not work are just as useful as the ones where it does.
+  - type: dropdown
+    id: works
+    attributes:
+      label: Does it work?
+      options:
+        - Works
+        - Partly works
+        - Does not work
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Phone model
+      placeholder: "Samsung Galaxy S23"
+    validations:
+      required: true
+  - type: input
+    id: android
+    attributes:
+      label: Android version
+      placeholder: "14"
+    validations:
+      required: true
+  - type: input
+    id: skin
+    attributes:
+      label: Vendor skin and version
+      placeholder: "One UI 6.1, MIUI 14, ColorOS 14, stock..."
+    validations:
+      required: true
+  - type: dropdown
+    id: sides
+    attributes:
+      label: Are both sides audible in the recording?
+      options:
+        - Both sides
+        - Only my voice
+        - Only the other side
+        - Silence
+        - Did not record
+    validations:
+      required: true
+  - type: dropdown
+    id: reboot
+    attributes:
+      label: Does the engine start again after a reboot?
+      options:
+        - Yes
+        - No
+        - Not tested
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Anything else, such as errors, workarounds, or settings you had to change.

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lint>
+    <!-- libadb is built for arm64-v8a only, on purpose -->
+    <issue id="ChromeOsAbiSupport" severity="ignore" />
+    <!-- Inside the Bouncy Castle library itself, not in our code -->
+    <issue id="TrustAllX509TrustManager">
+        <ignore path="**/bcpkix-jdk15on-1.70.jar" />
+    </issue>
+</lint>

@@ -1,0 +1,46 @@
+<b>Every call has an echo.</b>
+
+Sada automatically records both sides of regular phone calls on Android 13 and newer. It needs no root, no Shizuku and no computer after a one-time setup. Everything stays on your phone: no accounts, no analytics.
+
+<b>Features</b>
+<ul>
+<li>Automatic recording of incoming and outgoing calls</li>
+<li>Per-channel voice balancing, so your voice and theirs have a similar loudness</li>
+<li>Stereo AAC files: your voice on the left, theirs on the right, about 0.5 MB per minute</li>
+<li>List grouped by day, with contact names and Arabic-aware search</li>
+<li>Player with 1x, 1.5x and 2x speeds</li>
+<li>Who-spoke-when timeline, and listening to one side only</li>
+<li>Who-talked-more percentage</li>
+<li>Sada Monthly: a shareable card with your month in numbers, with no names or phone numbers on it</li>
+<li>Import earlier recordings from Recordings/Sada, for example after reinstalling</li>
+<li>Free space shown as the hours of calls it can still hold</li>
+<li>Marathon badge on calls of an hour or more, and milestones as your library grows</li>
+<li>Animated splash screen</li>
+<li>Optional fingerprint lock</li>
+<li>Quick Settings tile to toggle auto-recording</li>
+<li>Material You themed icon</li>
+<li>English and Arabic interface</li>
+</ul>
+
+<b>How it works</b>
+
+Android only lets system apps, or the shell identity, capture call audio. You pair Sada once with Android's built-in Wireless debugging by typing a 6-digit code into Sada's notification. Sada then starts a small recording engine as shell. After a reboot it restarts the engine by itself once Wi-Fi is connected.
+
+<b>Requirements and limits</b>
+<ul>
+<li>Android 13 or newer, arm64 devices only</li>
+<li>Developer options and USB debugging must stay enabled</li>
+<li>Wi-Fi is needed once after each reboot to start the engine</li>
+<li>Regular phone calls only: no WhatsApp or other VoIP calls</li>
+<li>Tested so far on one device. Some vendors may block call audio</li>
+</ul>
+
+<b>Privacy</b>
+
+Sada is fully offline. Recordings are stored on your device in Recordings/Sada and are never uploaded. The INTERNET permission is used only to talk to the phone's own adbd (ADB, with its port found through mDNS on the local network). There is no outbound internet traffic, no analytics and no accounts.
+
+<b>Legal notice</b>
+
+Recording laws differ by country, and many require the consent of everyone on the call. You are responsible for using Sada lawfully.
+
+This is a beta release. Source code: https://github.com/yousef-aman/sada-call-recorder

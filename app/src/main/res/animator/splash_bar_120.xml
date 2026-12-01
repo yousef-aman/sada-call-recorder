@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android"
+    android:ordering="sequentially">
+    <objectAnimator
+        android:duration="180"
+        android:interpolator="@android:interpolator/decelerate_quad"
+        android:propertyName="scaleY"
+        android:startOffset="120"
+        android:valueFrom="1"
+        android:valueTo="1.4"
+        android:valueType="floatType" />
+    <objectAnimator
+        android:duration="220"
+        android:interpolator="@android:interpolator/accelerate_decelerate"
+        android:propertyName="scaleY"
+        android:valueFrom="1.4"
+        android:valueTo="1"
+        android:valueType="floatType" />
+</set>

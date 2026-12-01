@@ -1,0 +1,39 @@
+Sada Call Recorder
+Copyright 2026 Yousef Aman (https://yousefaman.com)
+
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+This product includes software developed by third parties. The full license
+texts are in app/src/main/assets/licenses/.
+
+scrcpy-server 5.0.1
+  Copyright (C) Genymobile / Romain Vimont
+  Apache License 2.0
+  https://github.com/Genymobile/scrcpy
+  Used for call audio capture.
+
+Shizuku 13.6.0 (ADB pairing code)
+  Copyright (c) RikkaApps
+  Apache License 2.0
+  https://github.com/RikkaApps/Shizuku
+  The wireless-debugging pairing code is ported from Shizuku.
+
+BoringSSL
+  Copyright (c) Google Inc. and contributors
+  OpenSSL / ISC licenses
+  https://boringssl.googlesource.com/boringssl/
+
+Bouncy Castle 1.70
+  Copyright (c) The Legion of the Bouncy Castle Inc.
+  MIT License
+  https://www.bouncycastle.org/
+
+HiddenApiBypass 6.1
+  Copyright (c) LSPosed
+  Apache License 2.0
+  https://github.com/LSPosed/AndroidHiddenApiBypass
+
+AndroidX, Jetpack Compose and Media3
+  Copyright (c) The Android Open Source Project
+  Apache License 2.0
+  https://developer.android.com/jetpack

@@ -1,0 +1,9 @@
+First public beta.
+- Automatic recording of both sides of phone calls
+- Voice balancing and stereo files
+- Who-spoke-when timeline
+- Sada Monthly: a shareable card with no names or numbers
+- Import earlier recordings from Recordings/Sada
+- Free space in hours, marathon badge, milestones and an animated splash
+- Fingerprint lock, Quick Settings tile
+- English and Arabic

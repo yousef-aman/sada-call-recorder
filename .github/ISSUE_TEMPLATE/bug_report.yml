@@ -1,0 +1,52 @@
+name: Bug report
+description: Something in Sada does not work as expected
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Describe the problem and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Sada version
+      placeholder: "1.0.0-beta.1"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Phone model and Android version
+      placeholder: "Samsung Galaxy Note20 Ultra, Android 13"
+    validations:
+      required: true
+  - type: dropdown
+    id: engine
+    attributes:
+      label: Setup state
+      description: Settings in Sada shows the recording engine row.
+      options:
+        - Engine is running
+        - Engine is not running
+        - Not paired yet
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs (optional)
+      description: Remove anything private before pasting.
+      render: shell
